@@ -1,0 +1,3 @@
+Objetivo del proyecto: Gestionar las citas aprovechando la tecnologia
+Publico al que va dirigido: Pacientes, Medicos, Clinicas
+Caracteristicas Principales: Gestion de citas en linea, Medicos Disponibles a cualquier hora, Agendar citas en linea
